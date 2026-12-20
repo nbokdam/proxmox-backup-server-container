@@ -1,7 +1,7 @@
 FROM debian:trixie-slim@sha256:353279db7fe205451ab3aaf24621c31ce51c344b72fc8a1e9e8003dc03833747
 
 # renovate: datasource=deb depName=proxmox-backup-server registryUrl=http://download.proxmox.com/debian/pbs?suite=trixie&components=pbs-no-subscription&binaryArch=amd64
-ARG PBS_VERSION=4.2.15-1
+ARG PBS_VERSION=4.2.16-2
 
 ARG DEBIAN_FRONTEND=noninteractive
 
